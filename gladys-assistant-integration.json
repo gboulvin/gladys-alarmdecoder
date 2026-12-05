@@ -8,8 +8,8 @@
     "de": "DSC- und Honeywell-Alarmzentralen über AlarmDecoder: scharf, unscharf, Zonen",
     "es": "Centrales DSC y Honeywell con AlarmDecoder: armar, desarmar, zonas y relés"
   },
-  "version": "1.0.0",
-  "docker_image": "ghcr.io/gboulvin/gladys-alarmdecoder:1.0.0",
+  "version": "1.1.0",
+  "docker_image": "ghcr.io/gboulvin/gladys-alarmdecoder:1.1.0",
   "gladys_version": ">=5.1.0",
   "cover_image": "https://raw.githubusercontent.com/gboulvin/gladys-alarmdecoder/main/cover.png",
   "categories": ["security"],

@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-05
+
 ### Added
 
 - First version of the AlarmDecoder integration: local TCP link to an AlarmDecoder (AD2PI, AD2USB, AD2SERIAL), Honeywell/Ademco and DSC panels.
@@ -27,4 +29,5 @@ the notes of the version's GitHub Release.
 
 - The demo devices, the weather example and their tests from the template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-alarmdecoder/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-alarmdecoder/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-alarmdecoder/releases/tag/v1.1.0
