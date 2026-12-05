@@ -4,9 +4,9 @@ DSC and Honeywell alarm panels via AlarmDecoder: arm, disarm, zones, relays
 
 _Intégration AlarmDecoder pour Gladys Assistant._
 
-An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js).
+An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js). It talks to an [AlarmDecoder](https://www.alarmdecoder.com) (AD2PI, AD2USB, AD2SERIAL) over the local network, through its ser2sock port.
 
-> Status: in development. Follow the progress in the [issues](https://github.com/gboulvin/gladys-alarmdecoder/issues).
+> Status: first version. Follow the progress in the [issues](https://github.com/gboulvin/gladys-alarmdecoder/issues).
 
 ## Install
 

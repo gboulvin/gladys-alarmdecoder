@@ -1,0 +1,65 @@
+// Texts shown by the code (messages, widget content), in the four languages of
+// the integration. The core picks the one of the user.
+
+export const TEXTS = {
+  connected: {
+    en: 'Connected to the AlarmDecoder.',
+    fr: "Connecté à l'AlarmDecoder.",
+    de: 'Mit dem AlarmDecoder verbunden.',
+    es: 'Conectado al AlarmDecoder.',
+  },
+  disconnected: {
+    en: 'Not connected to the AlarmDecoder: check the address and the port.',
+    fr: "Non connecté à l'AlarmDecoder : vérifiez l'adresse et le port.",
+    de: 'Nicht mit dem AlarmDecoder verbunden: Adresse und Port prüfen.',
+    es: 'No conectado al AlarmDecoder: compruebe la dirección y el puerto.',
+  },
+  notConfigured: {
+    en: 'Enter the address of the AlarmDecoder in the configuration.',
+    fr: "Saisissez l'adresse de l'AlarmDecoder dans la configuration.",
+    de: 'Geben Sie die Adresse des AlarmDecoders in der Konfiguration ein.',
+    es: 'Introduzca la dirección del AlarmDecoder en la configuración.',
+  },
+  initFailed: {
+    en: 'Initialization failed, check the integration logs.',
+    fr: "L'initialisation a échoué, consultez les logs de l'intégration.",
+    de: 'Initialisierung fehlgeschlagen, siehe Integrationsprotokoll.',
+    es: 'La inicialización falló, consulte los registros de la integración.',
+  },
+  commandSent: {
+    en: 'Command sent to the panel.',
+    fr: 'Commande envoyée au panneau.',
+    de: 'Befehl an die Zentrale gesendet.',
+    es: 'Comando enviado a la central.',
+  },
+  commandRefused: {
+    en: 'Command not sent: not connected, or the alarm code is missing in the configuration.',
+    fr: "Commande non envoyée : non connecté, ou code d'alarme absent de la configuration.",
+    de: 'Befehl nicht gesendet: nicht verbunden oder Alarmcode in der Konfiguration fehlt.',
+    es: 'Comando no enviado: sin conexión o falta el código de alarma en la configuración.',
+  },
+  // Widget rows
+  connection: { en: 'Connection', fr: 'Connexion', de: 'Verbindung', es: 'Conexión' },
+  mode: { en: 'Mode', fr: 'Mode', de: 'Modus', es: 'Modo' },
+  ready: { en: 'Ready', fr: 'Prêt', de: 'Bereit', es: 'Listo' },
+  alarm: { en: 'Alarm', fr: 'Alarme', de: 'Alarm', es: 'Alarma' },
+  fire: { en: 'Fire', fr: 'Incendie', de: 'Feuer', es: 'Incendio' },
+  power: { en: 'Power', fr: 'Alimentation', de: 'Strom', es: 'Energía' },
+  openZones: { en: 'Open zones', fr: 'Zones ouvertes', de: 'Offene Zonen', es: 'Zonas abiertas' },
+  online: { en: 'Online', fr: 'En ligne', de: 'Online', es: 'En línea' },
+  offline: { en: 'Offline', fr: 'Hors ligne', de: 'Offline', es: 'Sin conexión' },
+  unknown: { en: 'Unknown', fr: 'Inconnu', de: 'Unbekannt', es: 'Desconocido' },
+  yes: { en: 'Yes', fr: 'Oui', de: 'Ja', es: 'Sí' },
+  no: { en: 'No', fr: 'Non', de: 'Nein', es: 'No' },
+  ok: { en: 'OK', fr: 'OK', de: 'OK', es: 'OK' },
+  sounding: { en: 'SOUNDING', fr: 'EN COURS', de: 'AUSGELÖST', es: 'ACTIVA' },
+  fireOn: { en: 'FIRE', fr: 'INCENDIE', de: 'FEUER', es: 'INCENDIO' },
+  acLost: { en: 'AC lost', fr: 'Secteur perdu', de: 'Netz weg', es: 'Sin red' },
+  batteryLow: { en: 'Battery low', fr: 'Pile faible', de: 'Akku leer', es: 'Batería baja' },
+  disarmed: { en: 'Disarmed', fr: 'Désarmé', de: 'Unscharf', es: 'Desarmada' },
+  armedHome: { en: 'Armed home', fr: 'Armé présent', de: 'Intern scharf', es: 'Armada casa' },
+  armedAway: { en: 'Armed away', fr: 'Armé absent', de: 'Extern scharf', es: 'Armada fuera' },
+  armAway: { en: 'Arm away', fr: 'Armer absent', de: 'Extern scharf', es: 'Armar fuera' },
+  armHome: { en: 'Arm home', fr: 'Armer présent', de: 'Intern scharf', es: 'Armar casa' },
+  disarm: { en: 'Disarm', fr: 'Désarmer', de: 'Unscharf', es: 'Desarmar' },
+};
