@@ -12,6 +12,19 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the AlarmDecoder integration, created from the Gladys JavaScript template.
+- First version of the AlarmDecoder integration: local TCP link to an AlarmDecoder (AD2PI, AD2USB, AD2SERIAL), Honeywell/Ademco and DSC panels.
+- Devices: the panel (armed away/home, ready, alarm, fire, AC power, battery, chime), the configured zones and the configured relays, all read-only.
+- Scene triggers: alarm mode changed, alarm triggered, fire alarm, zone opened, power trouble, AlarmDecoder offline.
+- Scene action to arm (home, away, night) or disarm the panel, and a Configuration button to test the connection.
+- Dashboard widget showing the state of the alarm, with optional arm and disarm buttons.
+- Manifest texts, documentation and messages in English, French, German and Spanish.
+
+### Changed
+
+- Checked the SDK `@gladysassistant/integration-sdk`: 0.16.1 is already the latest version.
+
+### Removed
+
+- The demo devices, the weather example and their tests from the template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-alarmdecoder/commits/main

@@ -2,7 +2,7 @@
   "name": "gladys-alarmdecoder",
   "version": "1.0.0",
   "private": true,
-  "description": "Official starter template to build an external integration for Gladys Assistant with the JavaScript SDK.",
+  "description": "Gladys Assistant integration for DSC and Honeywell alarm panels through an AlarmDecoder.",
   "type": "module",
   "main": "index.js",
   "scripts": {
